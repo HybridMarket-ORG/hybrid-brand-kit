@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 64" fill="none">
+  <defs>
+    <linearGradient id="hybridlicenses-ll-bg" x1="2" y1="2" x2="62" y2="62" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F1F5F9"/>
+    </linearGradient>
+    <linearGradient id="hybridlicenses-ll-pillar" x1="13" y1="13" x2="51" y2="51" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#334155"/>
+    </linearGradient>
+    <linearGradient id="hybridlicenses-ll-bridge" x1="26.5" y1="43" x2="37.5" y2="21" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#4F46E5"/>
+      <stop offset="55%" stop-color="#6366F1"/>
+      <stop offset="100%" stop-color="#A5B4FC"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="url(#hybridlicenses-ll-bg)" stroke="#CBD5E1" stroke-width="1.5"/>
+  <path d="M17 13H24.5V51H13V17L17 13Z" fill="url(#hybridlicenses-ll-pillar)"/>
+  <path d="M39.5 13H51V47L47 51H39.5V13Z" fill="url(#hybridlicenses-ll-pillar)"/>
+  <path d="M26.5 32L37.5 21V32L26.5 43V32Z" fill="url(#hybridlicenses-ll-bridge)"/>
+  <text x="78" y="32" font-family="'Space Grotesk', 'Segoe UI', system-ui, sans-serif" font-size="24" font-weight="700" letter-spacing="-0.6" fill="#0F131A">Hybrid<tspan fill="#4F46E5">Licenses</tspan></text>
+  <text x="79" y="50" font-family="'Inter', 'Segoe UI', system-ui, sans-serif" font-size="11.5" font-weight="500" letter-spacing="0.4" fill="#556070">POST-QUANTUM CRYPTOGRAPHIC LICENSING</text>
+</svg>

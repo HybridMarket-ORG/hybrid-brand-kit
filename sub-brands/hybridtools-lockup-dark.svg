@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 64" fill="none">
+  <defs>
+    <linearGradient id="hybridtools-ld-bg" x1="2" y1="2" x2="62" y2="62" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#11151E"/>
+      <stop offset="100%" stop-color="#08090C"/>
+    </linearGradient>
+    <linearGradient id="hybridtools-ld-pillar" x1="13" y1="13" x2="51" y2="51" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#CBD5E1"/>
+    </linearGradient>
+    <linearGradient id="hybridtools-ld-bridge" x1="26.5" y1="43" x2="37.5" y2="21" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#059669"/>
+      <stop offset="55%" stop-color="#10B981"/>
+      <stop offset="100%" stop-color="#6EE7B7"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="url(#hybridtools-ld-bg)" stroke="#262C3D" stroke-width="1.5"/>
+  <path d="M17 13H24.5V51H13V17L17 13Z" fill="url(#hybridtools-ld-pillar)"/>
+  <path d="M39.5 13H51V47L47 51H39.5V13Z" fill="url(#hybridtools-ld-pillar)"/>
+  <path d="M26.5 32L37.5 21V32L26.5 43V32Z" fill="url(#hybridtools-ld-bridge)"/>
+  <text x="78" y="32" font-family="'Space Grotesk', 'Segoe UI', system-ui, sans-serif" font-size="24" font-weight="700" letter-spacing="-0.6" fill="#F3F5F8">Hybrid<tspan fill="#34D399">Tools</tspan></text>
+  <text x="79" y="50" font-family="'Inter', 'Segoe UI', system-ui, sans-serif" font-size="11.5" font-weight="500" letter-spacing="0.4" fill="#969EAE">MAIL SECURITY & NETWORK DIAGNOSTICS</text>
+</svg>
