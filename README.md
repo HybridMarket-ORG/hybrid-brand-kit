@@ -92,6 +92,7 @@ Machine-readable tokens are available in [`tokens.json`](tokens.json).
 | [`og/`](og/) | 5 branded `1200×630` OpenGraph cards (`og-default`, `og-products`, `og-solutions`, `og-portfolio`, `og-hire`) |
 | [`favicons/`](favicons/) | `favicon.ico` (16+32), `favicon.svg`, `favicon-16x16.png`, `favicon-32x32.png`, `apple-touch-icon.png`, `icon-192.png`, `icon-512.png` |
 | [`3d-visuals/`](3d-visuals/) | 4 cohesive obsidian-and-cobalt 3D architectural hero renders in both `.webp` and `.jpg` |
+| [`templates/`](templates/) | Branded HTML [`email-signature.html`](templates/email-signature.html) and print-ready A4 [`b2b-proposal-onepager.html`](templates/b2b-proposal-onepager.html) |
 
 ### LinkedIn Cover Preview (`1584×396`)
 ![LinkedIn Cover Banner](social/linkedin-cover-1584x396.png)
